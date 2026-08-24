@@ -1,0 +1,13 @@
+material,energy_mev,mass_attenuation_cm2_g
+Lead,0.600,0.1248
+Lead,0.800,0.08870
+Aluminum,0.600,0.07802
+Aluminum,0.800,0.06841
+Iron,0.600,0.07704
+Iron,0.800,0.06699
+Copper,0.600,0.07625
+Copper,0.800,0.06605
+Tungsten,0.600,0.1093
+Tungsten,0.800,0.08066
+Concrete,0.600,0.08236
+Concrete,0.800,0.07227
